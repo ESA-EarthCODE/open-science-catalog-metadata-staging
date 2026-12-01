@@ -1,0 +1,96 @@
+{
+  "type": "Feature",
+  "id": "urn:uuid:5f3d0703-c00a-402d-980e-b852958fb102",
+  "geometry": null,
+  "properties": {
+    "created": "2024-12-01T00:00:00Z",
+    "updated": "2026-12-01T15:35:22Z",
+    "title": "Sentinel-1 Oil Spill Object Detection Pipeline 1-2-3-5",
+    "description": "Sentinel-1 Oil Spill Object Detection Pipeline using Deep Learning tecniques",
+    "language": {
+      "code": "en-US",
+      "name": "English (United States)"
+    },
+    "resourceLanguages": [
+      {
+        "code": "en-US",
+        "name": "English (United States)"
+      }
+    ],
+    "license": "MIT",
+    "contacts": [
+      {
+        "name": "Outmani, Sabrina",
+        "roles": [
+          "author",
+          "Project administration"
+        ],
+        "organization": "MEEO SRL",
+        "emails": [
+          {
+            "value": "outmani@meeo.it"
+          }
+        ]
+      },
+      {
+        "name": "Fazzini, Noemi",
+        "roles": [
+          "author",
+          "Project administration"
+        ],
+        "organization": "MEEO SRL",
+        "emails": [
+          {
+            "value": "fazzini@meeo.it"
+          }
+        ]
+      },
+      {
+        "organization": "INESCTEC",
+        "roles": [
+          "publisher"
+        ]
+      }
+    ],
+    "application:container": "Common Workflow Language",
+    "application:entrypoint": "",
+    "application:languages": [
+      "cwl"
+    ],
+    "published": "2026-12-01T16:35:20Z",
+    "keywords": [
+      "oil spill",
+      "SAR",
+      "deep learning",
+      "object detection",
+      "Sentinel-1"
+    ],
+    "themes": [],
+    "version": "1.0.0"
+  },
+  "links": [
+    {
+      "rel": "application",
+      "href": "file:///Users/gerald.fenoy/WORK/2026/EH26/eoap-validator/medslik_157-1.cwl",
+      "type": "application/cwl",
+      "application:container": "Common Workflow Language",
+      "application:entrypoint": "",
+      "application:languages": [
+        "cwl"
+      ],
+      "file:checksum": "1220f5249c2b6376ea618a1e16375790355d593054cf08b219ccdbaa4fbaeae514a2",
+      "file:size": 33381
+    },
+    {
+      "rel": "help",
+      "href": "https://inesctec.pt/",
+      "title": "Help"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/application/v0.1.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/timestamps/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.2.0/schema.json"
+  ]
+}
